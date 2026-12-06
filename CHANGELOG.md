@@ -7,12 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-06
+
+### Added
+
+- Install dependabot.  
+  dependabotを導入.
+
 ### Changed
 
 - Update the pre-commit-vba hook to v0.4.13.  
   pre-commit-vba フックを v0.4.13 に更新.
 - Update the cspell-cli hook to v10.5.0.  
   cspell-cli フックを v10.5.0 に更新.
+- Update the `prek` auto-update workflow actions to v3.1.1 and v3.1.2.  
+  `prek` 自動更新ワークフローのアクションを v3.1.1 と v3.1.2 に更新.
 
 ## [0.1.9] - 2026-11-22
 
@@ -22,8 +31,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pre-commit-vba フックを v0.4.11 に更新.
 - Update the cspell-cli hook to v10.4.1.  
   cspell-cli フックを v10.4.1 に更新.
-- Update the `prek` auto-update workflow actions to v3.1.1 and v8.1.3.  
-  `prek` 自動更新ワークフローのアクションを v3.1.1 と v8.1.3 に更新.
+- Update the `prek` auto-update workflow actions to v3.0.1 and v3.1.1.  
+  `prek` 自動更新ワークフローのアクションを v3.0.1 と v3.1.1 に更新.
+- Update the `create-pull-request` auto-update workflow actions to v8.1.1 and v8.1.3.  
+  `create-pull-request` 自動更新ワークフローのアクションを v8.1.1 と v8.1.3 に更新.
 
 ## [0.1.8] - 2026-10-25
 
@@ -114,14 +125,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Release as first version.  
     最初のバージョンとしてリリース.
 
-[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.9...HEAD
-[0.1.9]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.9
-[0.1.8]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.8
-[0.1.7]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.7
-[0.1.6]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.6
-[0.1.5]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.5
-[0.1.4]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.4
-[0.1.3]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.3
-[0.1.2]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.2
-[0.1.1]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.1
+[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.9...v0.1.10
+[0.1.9]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.8...v0.1.9
+[0.1.8]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.7...v0.1.8
+[0.1.7]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.6...v0.1.7
+[0.1.6]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.5...v0.1.6
+[0.1.5]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.4...v0.1.5
+[0.1.4]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.3...v0.1.4
+[0.1.3]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.2...v0.1.3
+[0.1.2]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/releases/tag/v0.1.0
