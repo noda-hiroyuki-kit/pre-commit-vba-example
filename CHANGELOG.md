@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update the pre-commit-vba hook to v0.4.15.  
+  pre-commit-vba フックを v0.4.15 に更新.
+- Update the cspell-cli hook to v10.7.0.  
+  cspell-cli フックを v10.7.0 に更新.
+
 ## [0.1.10] - 2026-12-06
 
 ### Added
