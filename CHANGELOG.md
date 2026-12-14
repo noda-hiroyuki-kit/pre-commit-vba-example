@@ -7,12 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-15
+
 ### Changed
 
 - Update the pre-commit-vba hook to v0.4.15.  
   pre-commit-vba フックを v0.4.15 に更新.
 - Update the cspell-cli hook to v10.7.0.  
   cspell-cli フックを v10.7.0 に更新.
+- Update the `create-pull-request` auto-update workflow actions to v8.1.3 and v8.1.4.  
+  `create-pull-request` 自動更新ワークフローのアクションを v8.1.3 と v8.1.4 に更新.
 
 ## [0.1.10] - 2026-12-06
 
@@ -132,7 +136,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Release as first version.  
     最初のバージョンとしてリリース.
 
-[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.10...HEAD
+[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.11...HEAD
+[0.1.11]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.7...v0.1.8
