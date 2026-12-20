@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.12] - 2026-12-20
+
+### Changed
+
+- Update the pre-commit-vba hook to v0.4.16.  
+  pre-commit-vba フックを v0.4.16 に更新.
+
 ## [0.1.11] - 2026-12-15
 
 ### Changed
@@ -136,7 +143,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Release as first version.  
     最初のバージョンとしてリリース.
 
-[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.11...HEAD
+[Unreleased]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.12...HEAD
+[0.1.12]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.11...v0.1.12
 [0.1.11]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/noda-hiroyuki-kit/pre-commit-vba-example/compare/v0.1.8...v0.1.9
